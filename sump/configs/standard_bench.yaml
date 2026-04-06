@@ -1,0 +1,43 @@
+# SUMP Standard Benchmark Configuration
+# Usage: sump run --config configs/standard_bench.yaml --model <path>
+
+benchmark:
+  num_runs: 10
+  warmup_runs: 3
+  max_tokens: 256
+  prompt_file: prompts/diverse_50.txt
+
+backends:
+  - mlc
+  - executorch
+
+mlc:
+  gpu_backend: vulkan
+  quantization: q4f16_1
+  num_shards: 1
+  prefill_chunk_size: 512
+  max_num_sequence: 1
+  max_total_sequence_length: 4096
+
+executorch:
+  delegate: xnnpack
+  num_threads: 4
+  use_fp16: false
+  htp_performance_mode: balanced
+
+agent:
+  sampling_interval_ms: 50
+  ring_buffer_size_mb: 4
+  enable_cpu_sampler: true
+  enable_memory_sampler: true
+  enable_gpu_sampler: true
+  enable_thermal_sampler: true
+  enable_power_sampler: true
+  adb_forward_port: 7700
+
+output:
+  directory: ./results
+  formats:
+    - sqlite
+    - json
+    - html

@@ -1,0 +1,62 @@
+# === Build outputs ===
+sump/build/
+sump/*/build/
+sump/backends/*/build/
+*.apk
+*.aab
+*.class
+*.jar
+*.aar
+
+# === Gradle ===
+.gradle/
+sump/.gradle/
+local.properties
+
+# === Android ===
+sump/app/release/
+sump/captures/
+
+# === NDK ===
+*.o
+*.so
+*.a
+**/.cxx/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+env/
+
+# === Node ===
+node_modules/
+sump/dashboard/frontend/dist/
+.env
+.env.local
+
+# === Results & databases ===
+sump/results/
+*.db
+*.db-wal
+*.db-shm
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Logs ===
+*.log
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo

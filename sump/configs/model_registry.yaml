@@ -1,0 +1,4 @@
+# SUMP Model Registry — registered model artifacts
+# Add models with: sump models add --path <model_dir>
+
+models: []

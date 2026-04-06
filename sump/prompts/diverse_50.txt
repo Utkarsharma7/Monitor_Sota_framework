@@ -1,0 +1,50 @@
+The meaning of life is
+Explain quantum computing in simple terms.
+Write a Python function to sort a list using merge sort.
+What are the main differences between TCP and UDP protocols?
+Describe the process of photosynthesis step by step.
+Translate the following to French: The weather is beautiful today.
+Summarize the key events of World War II in three paragraphs.
+Write a haiku about artificial intelligence.
+Explain how transformers work in machine learning.
+What is the time complexity of binary search and why?
+Write a short story about a robot discovering emotions.
+List the top 5 programming languages in 2024 and explain why.
+How does the human immune system fight off viruses?
+Explain the difference between supervised and unsupervised learning.
+Write a SQL query to find the top 10 customers by revenue.
+What causes black holes and how do they form?
+Describe the architecture of a modern CPU.
+Write a regex pattern to validate email addresses.
+Explain the CAP theorem in distributed systems.
+How do neural networks learn through backpropagation?
+What is the difference between REST and GraphQL APIs?
+Write a brief explanation of blockchain technology.
+Describe three strategies for reducing memory usage in mobile apps.
+What are the benefits of quantization in neural network inference?
+Explain how garbage collection works in Java.
+Write a function to find the longest common subsequence of two strings.
+What is the difference between threads and processes?
+Describe how HTTPS encryption works end to end.
+Explain the concept of attention mechanism in transformers.
+What makes Rust memory-safe without a garbage collector?
+Write a brief guide on optimizing Android app battery usage.
+Describe the differences between ARM and x86 architectures.
+Explain how a GPU differs from a CPU for parallel computation.
+What is the Vulkan graphics API and why is it important for mobile?
+Describe the ONNX runtime and its purpose.
+Write a comparison of PyTorch and TensorFlow for mobile inference.
+Explain the concept of knowledge distillation in ML.
+What is pruning in the context of neural network optimization?
+Describe how INT8 quantization affects model accuracy.
+Explain the KV-cache optimization in transformer inference.
+Write about the challenges of running LLMs on mobile devices.
+What is speculative decoding and how does it improve inference?
+Describe the role of the NPU in modern mobile SoCs.
+Explain how flash attention works and its benefits.
+What are the tradeoffs between FP16 and INT4 inference?
+Describe the XNNPACK library and its optimizations for ARM.
+Write about the Hexagon DSP and its role in Qualcomm chips.
+Explain the concept of tensor parallelism for model inference.
+What is the difference between static and dynamic quantization?
+Describe best practices for benchmarking ML models on Android.

@@ -1,0 +1,32 @@
+# SUMP Stress Benchmark — extended run for thermal and sustained throughput analysis
+# Usage: sump run --config configs/stress_bench.yaml --model <path>
+
+benchmark:
+  num_runs: 50
+  warmup_runs: 5
+  max_tokens: 512
+  prompt_file: prompts/diverse_50.txt
+
+backends:
+  - both
+
+mlc:
+  gpu_backend: vulkan
+  quantization: q4f16_1
+  num_shards: 1
+  prefill_chunk_size: 1024
+  max_total_sequence_length: 8192
+
+executorch:
+  delegate: xnnpack
+  num_threads: 8
+  use_fp16: false
+
+agent:
+  sampling_interval_ms: 25
+  ring_buffer_size_mb: 8
+  enable_cpu_sampler: true
+  enable_memory_sampler: true
+  enable_gpu_sampler: true
+  enable_thermal_sampler: true
+  enable_power_sampler: true

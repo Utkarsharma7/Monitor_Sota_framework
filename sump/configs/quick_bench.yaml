@@ -1,0 +1,25 @@
+# SUMP Quick Benchmark — fast validation run
+# Usage: sump run --config configs/quick_bench.yaml --model <path>
+
+benchmark:
+  num_runs: 3
+  warmup_runs: 1
+  max_tokens: 64
+  prompt_file: prompts/diverse_50.txt
+
+backends:
+  - both
+
+mlc:
+  gpu_backend: vulkan
+  quantization: q4f16_1
+  prefill_chunk_size: 256
+
+executorch:
+  delegate: xnnpack
+  num_threads: 4
+
+agent:
+  sampling_interval_ms: 100
+  enable_gpu_sampler: false
+  enable_power_sampler: false
